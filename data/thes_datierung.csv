@@ -16,6 +16,7 @@ id,werte
 "1014",Spätmesolithikum
 "1015",Neolithikum
 "1016",Altneolithikum
+"1121",Älteste Bandkeramik
 "1017",Ältere Bandkeramik
 "1018",Mittlere Bandkeramik
 "1019",Jüngere Bandkeramik
@@ -42,7 +43,7 @@ id,werte
 "1040",Bronzezeit
 "1041",Frühe Bronzezeit
 "1042",Bz A
-"1043",Übergang Frühe/Mittlere Bronzezeit ()
+"1043",Übergang Frühe/Mittlere Bronzezeit
 "1044",Mittlere Bronzezeit
 "1045",Bz B
 "1046",Bz C
@@ -102,9 +103,9 @@ id,werte
 "1100",Jüngere Merowingerzeit (601-720)
 "1101",karolingisch (8.-9. Jh.)
 "1102",ottonisch (10. Jh.)
-"1103",Übergang Früh-/Hochmittelalter (10.-11 Jh.)
+"1103",Übergang Früh-/Hochmittelalter (10.-11. Jh.)
 "1104",Hochmittelalter
-"1105",Hochmittelalter 12. Jh
+"1105",Hochmittelalter 12. Jh.
 "1106",Hochmittelalter 13. Jh.
 "1107",Übergang Hoch-/Spätmittelalter
 "1108",Spätmittelalter
@@ -120,4 +121,3 @@ id,werte
 "1118",Moderne (19. Jh.)
 "1119",Moderne (20. Jh.)
 "1120",Moderne (21. Jh.)
-"1121",Älteste Bandkeramik
