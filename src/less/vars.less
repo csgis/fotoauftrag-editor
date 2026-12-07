@@ -1,0 +1,76 @@
+@swatches : {
+	white      : #ffffff;	
+	black      : black;
+	
+	lightGrey  : lighten( black, 90 );
+	middleGrey : lighten( black, 65 );
+	grey       : lighten( black, 50 );
+	darkGrey   : lighten( black, 30 );
+	fontBlack  : lighten( black, 10 );
+	
+	lightGreen : #E3F9D0;
+	green      : darken( #E3F9D0, 15 );
+	darkGreen  : darken( #E3F9D0, 50 );
+	
+	lightRed   : lighten( #FEC8C9, 3 );
+	red        : darken( #FEC8C9, 10 );
+	darkRed    : darken( #FEC8C9, 40 );
+	
+	blue       : #0275D8;
+	
+	black10    : lighten( black, 90 );
+	black20    : lighten( black, 80 );
+	black30    : lighten( black, 70 );
+	black40    : lighten( black, 60 );
+	black50    : lighten( black, 50 );
+	black60    : lighten( black, 40 );
+	black70    : lighten( black, 30 );
+	black80    : lighten( black, 20 );
+	black90    : lighten( black, 10 );
+	black100   : lighten( black,  0 );
+}
+@spacings : {
+	medium  : 1rem;
+	default : 0.5rem;
+	large   : 2.5rem;
+}
+
+@screenWidths : {
+	xs : 350px;
+	sm : 750px;
+	md : 1023px;
+	lg : 1500px;
+	xl : 1800px;
+}
+@mediaQueries : {
+	xs : ~"(max-width:" @screenWidths[xs] ~")";
+	sm : ~"(max-width:" @screenWidths[sm] ~")";
+	md : ~"(max-width:" @screenWidths[md] ~")";
+	dt : ~"(min-width:" @screenWidths[md] ~")";
+	lg : ~"(min-width:" @screenWidths[lg] ~")";
+	xl : ~"(min-width:" @screenWidths[xl] ~")";
+}
+// flat aliases for use in media queries: @media @{mq-sm} { ... }
+// (LESS 4 deprecates bare variables like `@media @mediaQueries[sm]`)
+@mq-xs : @mediaQueries[xs];
+@mq-sm : @mediaQueries[sm];
+@mq-md : @mediaQueries[md];
+@mq-dt : @mediaQueries[dt];
+@mq-lg : @mediaQueries[lg];
+@mq-xl : @mediaQueries[xl];
+@transitions  : {
+	colorChangeDuration : 0.1s;
+	splashscreenDisappearDuration : 0.5s;
+}
+@assetsPath   : "@/../../assets";
+
+/*
+Das ist eine gute Idee allerdings bekomme ich sie nicht
+via background-image: url('@{assetsPath}/images/icon--rightArrow.svg'); 
+zum laufen
+
+@paths : {
+assets: "@/../../assets";
+images: "@/../../assets/images";
+}
+*/
