@@ -4,7 +4,7 @@ import _ from 'lodash'
  * Splits a multiselect value string ("A, B, C") back into its single values.
  *
  * Multiselect values are joined with ', ' for the CSV export. Some thesaurus
- * entries contain ', ' themselves (e.g. "provinzal-römisch, 1. Hälfte 1. Jh."),
+ * entries contain ', ' themselves (e.g. "germanisch Stufe D, frühalamannisch"),
  * so a plain split would tear them apart. If a haystack (the thesaurus values)
  * is given, adjacent parts are re-joined to the longest known thesaurus value.
  *

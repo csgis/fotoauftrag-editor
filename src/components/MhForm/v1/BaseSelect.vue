@@ -168,7 +168,8 @@
 				handler: function( to, from ) { 
 					//console.log('watcher filterModel', from, to)
 					
-					this.filterModel = this.filterModel.trim() // no spaces allowed
+					// do not trim the model itself: that deleted every typed space
+					// and made filters like "Ha A" impossible to enter
 					this.updateInternalOptions()
 				},
 				immediate: true,
@@ -292,18 +293,17 @@
 				this.doWatchInternalOptions = true
 			},
 			isVisibleOption( option ){
-				const useFilterModel = this.filterModel && this.filterModel.length
-				let isVisible = true
-				
-				if( useFilterModel ){
-					const testValue = option.value.toLowerCase()
-					const testAgainstValue = this.filterModel.toLowerCase()
-					const isMatching = testValue.includes( testAgainstValue )
-					//console.log( index, testValue, testAgainstValue, isMatching )
-					isVisible = isMatching
-				}
-				
-				return isVisible
+				// whitespace is collapsed, so "ha  a" finds "Ha A"; as a fallback the
+				// comparison ignores all whitespace, so "1.Jh" finds "1. Jh."
+				const normalize = ( str ) => String( str ).toLowerCase().replace( /\s+/g, ' ' ).trim()
+				const filter = normalize( this.filterModel )
+
+				if( !filter ) return true
+
+				const value = normalize( option.value )
+				if( value.includes( filter ) ) return true
+
+				return value.replace( / /g, '' ).includes( filter.replace( / /g, '' ) )
 			},
 			clickFakeOption( e, option ){
 				const oldState = option.selected
@@ -505,6 +505,7 @@
 			}
 		}
 		.BaseSelect__optionsList {
+			margin-top: -1px;
 			min-height: @selectElm[multipleMinHeight];
 			max-height: @selectElm[multipleMaxHeight];
 			overflow: hidden;
@@ -533,7 +534,9 @@
 			//text-overflow: ellipsis;
 			transition: all 0.1s ease;
 			
-			&:not(:first-child){ border-top: @selectElm[border]; }
+			// every item gets a top border; the list's margin-top: -1px lets the
+			// first visible one overlap the filter bar's bottom border
+			border-top: @selectElm[border];
 			//&::before { content: "☑" }
 			&::before { 
 				//content: "☐";
@@ -545,12 +548,13 @@
 			background-color: @selectElm[activeBackgroundColor];
 			color: @selectElm[activeForegroundColor];
 		}
+		// Hidden items are taken out of the layout completely. They used to be
+		// collapsed with height: 0 + margin-top: -1px against a 1px border. At
+		// display scalings like 125 % / 150 % (Windows, Edge) browsers round the
+		// border and the margin differently, so every hidden item shifted the
+		// following ones by a fraction of a pixel and the visible items overlapped.
 		.BaseSelect__optionsItem--isHidden {
-			//color: red;
-			height: 0px;
-			margin-top: -1px;
-			border-color: transparent !important;
-			background-color: transparent !important;
+			display: none;
 		}
 		.BaseSelect__checkbox {
 			.checkboxMixin();

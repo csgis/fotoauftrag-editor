@@ -1,123 +1,148 @@
 id,werte
-"1000",unbestimmt
-"1001",Erdgeschichte
-"1002",Vorgeschichte
-"1003",Steinzeit
-"1004",Paläolithikum
-"1005",Altpaläolithikum
-"1006",Mittelpaläolithikum
-"1007",Jungpaläolithikum
-"1008",Aurignacien
-"1009",Gravettien
-"1010",Magdalénien
-"1011",Spätpaläolithikum
-"1012",Mesolithikum
-"1013",Frühmesolithikum
-"1014",Spätmesolithikum
-"1015",Neolithikum
-"1016",Altneolithikum
-"1121",Älteste Bandkeramik
-"1017",Ältere Bandkeramik
-"1018",Mittlere Bandkeramik
-"1019",Jüngere Bandkeramik
-"1020",Mittelneolithikum
-"1021",Hinkelstein 
-"1022",Großgartach
-"1023",Stichbandkeramik
-"1024",Rössen
-"1025",Jungneolithikum
-"1026",Bischheim
-"1027",Aichbühl
-"1028",Schwieberdingen
-"1029",Michelsberg
-"1030",Schussenried
-"1031",Hornstaad
-"1032",Pfyn-Altheim
-"1033",Spätneolithikum
-"1034",Horgen
-"1035",Endneolithikum
-"1036",Goldberg 3
-"1037",Schnurkeramik
-"1038",Glockenbecher
-"1039",Metallzeiten
-"1040",Bronzezeit
-"1041",Frühe Bronzezeit
-"1042",Bz A
-"1043",Übergang Frühe/Mittlere Bronzezeit
-"1044",Mittlere Bronzezeit
-"1045",Bz B
-"1046",Bz C
-"1047",Urnenfelderzeit
-"1048",Bz D
-"1049",Bz D/A1
-"1050",Ha A
-"1051",Ha A1
-"1052",Ha A2
-"1053",Ha B
-"1054",Ha B1
-"1055",Ha B2/3
-"1056",Vorröm. Eisenzeit
-"1057",Hallstattzeit
-"1058",Ältere Hallstattzeit (Ha C)
-"1059",Ha C/D1
-"1060",Jüngere Hallstattzeit (Ha D)
-"1061",Ha D1
-"1062",Ha D2
-"1063",Ha D2/D3
-"1064",Ha D3
-"1065",Späthallstatt-/Frühlatènezeit (Ha D/Lt A)
-"1066",Latènezeit
-"1067",Frühe Latènezeit (Lt A/B)
-"1068",LT A
-"1069",LT B
-"1070",LT B1
-"1071",LT B2
-"1072",Mittlere Latènezeit (Lt C)
-"1073",Jüngere Latènezeit (Lt C/D)
-"1074",Späte Latènezeit (Lt D)
-"1075",Frühgeschichte
-"1076",Römische Kaiserzeit
-"1077",Frühe Römische Kaiserzeit
-"1078","provinzal-römisch, 1. Hälfte 1. Jh."
-"1079","provinzal-römisch, 2. Hälfte 1. Jh."
-"1080",Frühe/Mittlere Römische Kaiserzeit 
-"1081","germanisch, Stufe B (50-180)"
-"1082",Mittlere Römische Kaiserzeit
-"1083","provinzal-römisch, 1. Hälfte 2. Jh."
-"1084","provinzal-römisch, 2. Hälfte 2. Jh."
-"1085","germanisch, Stufe C1 (181-260)"
-"1086","provinzal-römisch, 1. Hälfte 3. Jh. (201-260)"
-"1087",Mittlere/Späte Römische Kaiserzeit 
-"1088","provinzal-römisch, 2. - 3. Jh."
-"1089",Späte Römische Kaiserzeit
-"1090","provinzal-römisch, 2. Hälfte 3. Jh. (261-300)"
-"1091","provinzal-römisch, 4. Jh. (301-375)"
-"1092","germanisch, Stufe C2/C3 (261-375)"
-"1093",Völkerwanderungszeit
-"1094",2. Hälfte 4. Jh. (376-400)
-"1095",1. Hälfte 5. Jh. (401-450)
-"1096","germanisch, Stufe D (376-420)"
-"1097",Mittelalter
-"1098",Frühmittelalter
-"1099",Ältere Merowingerzeit (450-600)
-"1100",Jüngere Merowingerzeit (601-720)
-"1101",karolingisch (8.-9. Jh.)
-"1102",ottonisch (10. Jh.)
-"1103",Übergang Früh-/Hochmittelalter (10.-11. Jh.)
-"1104",Hochmittelalter
-"1105",Hochmittelalter 12. Jh.
-"1106",Hochmittelalter 13. Jh.
-"1107",Übergang Hoch-/Spätmittelalter
-"1108",Spätmittelalter
-"1109",Spätmittelalter 14. Jh.
-"1110",Spätmittelalter 15. Jh.
-"1111",Neuzeit
-"1112",Frühe Neuzeit
-"1113",Frühe Neuzeit (16.- 17. Jh.)
-"1114",Frühe Neuzeit (16. Jh.) 
-"1115",Frühe Neuzeit (17. Jh.)
-"1116",Frühe Neuzeit (18. Jh.)
-"1117",Moderne
-"1118",Moderne (19. Jh.)
-"1119",Moderne (20. Jh.)
-"1120",Moderne (21. Jh.)
+1000,unbestimmt
+1001,Erdgeschichte
+1002,Vorgeschichte
+1003,Steinzeit
+1004,Paläolithikum
+1005,Altpaläolithikum
+1006,Mittelpaläolithikum
+1007,Jungpaläolithikum
+1008,Aurignacien
+1009,Gravettien
+1010,Magdalénien
+1011,Spätpaläolithikum
+1012,Mesolithikum
+1013,Frühmesolithikum
+1014,Spätmesolithikum
+1015,Neolithikum
+1016,Altneolithikum
+1121,Älteste Bandkeramik
+1017,Ältere Bandkeramik
+1018,Mittlere Bandkeramik
+1019,Jüngere Bandkeramik
+1020,Mittelneolithikum
+1021,Hinkelstein
+1022,Großgartach
+1023,Stichbandkeramik
+1024,Rössen
+1025,Jungneolithikum
+1026,Bischheim
+1027,Aichbühl
+1028,Schwieberdingen
+1029,Michelsberg
+1122,Straßburger/Entzheimer
+1030,Schussenried
+1031,Hornstaad
+1123,Pfyn
+1032,Pfyn-Altheim
+1033,Spätneolithikum
+1034,Horgen
+1124,Böckinger Gruppe
+1036,Goldberg 3
+1035,Endneolithikum
+1037,Schnurkeramik
+1038,Glockenbecher
+1039,Metallzeiten
+1040,Bronzezeit
+1043,Frühe/Mittlere Bronzezeit
+1041,Frühe Bronzezeit (Bz A)
+1125,Bz A1
+1126,Bz A2
+1162,Bz A2a
+1163,Bz A2b
+1164,Bz A2c
+1044,Mittlere Bronzezeit
+1045,Mittlere Bronzezeit (Bz B)
+1127,Bz B (älter/B1)
+1128,Bz B (jünger/B2)
+1046,Mittlere Bronzezeit (Bz C)
+1129,Bz C1
+1130,Bz C2
+1047,Urnenfelderzeit/Späte Bronzezeit
+1048,Späte Bronzezeit (Bz D)
+1165,Bz D1
+1166,Bz D2
+1050,Urnenfelderzeit (Ha A)
+1051,Ha A1
+1052,Ha A2
+1053,Urnenfelderzeit (Ha B)
+1054,Ha B1
+1131,Ha B2
+1132,Ha B3
+1056,Eisenzeit
+1057,Hallstattzeit
+1058,Ältere Hallstattzeit (Ha C)
+1059,Ha C/D1
+1060,Jüngere Hallstattzeit (Ha D)
+1061,Ha D1
+1062,Ha D2
+1064,Ha D3
+1065,Späthallstatt-/Frühlatènezeit (Ha D/Lt A)
+1066,Latènezeit
+1067,Frühe Latènezeit (Lt A/B)
+1068,Lt A
+1133,Lt A1
+1134,Lt A2
+1069,Lt B
+1070,Lt B1
+1071,Lt B2
+1073,Jüngere Latènezeit (Lt C/D)
+1072,Mittlere Latènezeit (Lt C)
+1135,Lt C1
+1136,Lt C2
+1074,Späte Latènezeit (Lt D)
+1137,Lt D1
+1138,Lt D2
+1075,Frühgeschichte
+1076,Römische Kaiserzeit
+1077,Frühe Römische Kaiserzeit
+1139,"augusteische Zeit, Ende 1. Jh. v. Chr. - Anfang 1. Jh. n. Chr."
+1140,"provinzial-römisch, Anfang 1. Jh. - 2. Drittel 1. Jh. (Tiberius - vorflavisch)"
+1141,germanisch Stufe A
+1081,"germanisch Stufe B (Frühe/Mittlere RKZ, Neckarsuebisch)"
+1082,Mittlere Römische Kaiserzeit
+1142,"provinzial-römisch, 2. Drittel 1. Jh. - Anfang 2. Jh. (Flavisch - Trajanisch)"
+1143,"provinzial-römisch, Anfang 2. Jh. - 2. Drittel 2. Jh. (Hadrian - Antoninisch)"
+1144,"provinzial-römisch, 3. Drittel 2. Jh. - 1. Drittel 3. Jh. (Marc Aurel - Severer)"
+1145,"provinzial-römisch, 2. Drittel 3. Jh. (Soldatenkaiser)"
+1085,germanisch Stufe C1
+1093,Frühalamannisch/Spätantike/Völkerwanderungszeit
+1146,"römisch, 3. Drittel 3. Jh. - Mitte 4. Jh. (Sonderreich - Konstantinisch)"
+1147,"römisch, Mitte 4. - Mitte 5. Jh. (Valentinianisch - Theodosisch)"
+1092,"germanisch Stufe C2/C3, frühalamannisch"
+1096,"germanisch Stufe D, frühalamannisch"
+1148,"protomerowingisch, Phase SD1"
+1149,Mittelalter/Neuzeit
+1097,Mittelalter
+1150,Früh-/Hochmittelalter
+1098,Frühmittelalter
+1151,Merowingerzeit
+1099,Ältere Merowingerzeit
+1152,Ältere MWZ I
+1153,Ältere MWZ II
+1154,Ältere MWZ III
+1155,Jüngere Merowingerzeit I/II
+1156,Jüngere MWZ I
+1157,Jüngere MWZ II
+1158,Jüngere Merowingerzeit III/endmerowingisch
+1159,Jüngere MWZ III
+1160,endmerowingisch
+1101,karolingisch (8.-9. Jh.)
+1104,Hochmittelalter
+1102,ottonisch (10. Jh.)
+1161,Hochmittelalter (11. Jh.)
+1105,Hochmittelalter (12. Jh.)
+1106,Hochmittelalter (1. Hälfte 13. Jh.)
+1108,Spätmittelalter
+1109,Spätmittelalter (2. Hälfte 13. Jh./14. Jh.)
+1110,Spätmittelalter (15. Jh.)
+1111,Neuzeit
+1112,Frühe Neuzeit
+1113,Frühe Neuzeit (16.- 17. Jh.)
+1114,Frühe Neuzeit (16. Jh.)
+1115,Frühe Neuzeit (17. Jh.)
+1116,Frühe Neuzeit (18. Jh.)
+1117,Moderne
+1118,Moderne (19. Jh.)
+1119,Moderne (20. Jh.)
+1120,Moderne (21. Jh.)
