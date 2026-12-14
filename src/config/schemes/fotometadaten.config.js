@@ -12,7 +12,7 @@
 import _ from 'lodash'
 import splitMultiValue from '@/utils/splitMultiValue.js'
 
-// all paths follow Vite's `base` ('/' on the own server, '/fotoauftrag-editor/' on GitHub Pages)
+// all paths follow Vite's `base`: './' in the build, so they resolve relative to the page
 const BASE_URL = import.meta.env.BASE_URL
 
 const thesauri = { // die json-files für die thesauri liegen unter /public/

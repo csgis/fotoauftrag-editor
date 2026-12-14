@@ -5,6 +5,9 @@ import vue from '@vitejs/plugin-vue'
 // Output layout matches the original production build:
 // /assets/js/*.js, /assets/css/*.css, /assets/img/*, with source maps.
 export default defineConfig({
+	// relative paths: the same build runs in any folder, e.g. a domain that
+	// points directly at it as well as GitHub Pages under /fotoauftrag-editor/
+	base: './',
 	plugins: [ vue() ],
 	resolve: {
 		alias: {

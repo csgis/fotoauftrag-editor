@@ -11,8 +11,8 @@ Live: https://csgis.github.io/fotoauftrag-editor/
 ```bash
 npm install
 npm run dev                    # development server
-npm run build                  # build for the web root -> dist/
-npm run build:gh-pages         # build for GitHub Pages -> dist/
+npm run build                  # build -> dist/ (relative paths, runs in any folder)
+npm run build:gh-pages         # same, plus 404.html and .nojekyll for GitHub Pages
 npm run thesauri:datierungen   # data/thes_datierung.csv -> public/thesauri/datierungen.json
 ```
 
