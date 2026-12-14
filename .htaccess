@@ -6,4 +6,22 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 # Redirect every route to index.html
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^.*$ /index.html [L,QSA]
+RewriteRule ^ index.html [L,QSA]
+
+# Caching
+# Without Cache-Control headers browsers guess how long a file stays fresh
+# (often ~10 % of its age since Last-Modified), so an old index.html could be
+# reused for months and kept loading the old JavaScript.
+<IfModule mod_headers.c>
+	# files without a hash in their name: always revalidate with the server
+	# (a cheap 304 Not Modified if nothing changed)
+	<FilesMatch "\.(html|json|ico)$|^papaparse(\.min)?\.js$">
+		Header set Cache-Control "no-cache"
+	</FilesMatch>
+
+	# assets/ only holds files with a content hash in their name (index.B0KQmnYe.js):
+	# a new build gets new names, so they may be cached for good
+	<If "%{REQUEST_URI} =~ m#/assets/#">
+		Header set Cache-Control "public, max-age=31536000, immutable"
+	</If>
+</IfModule>
